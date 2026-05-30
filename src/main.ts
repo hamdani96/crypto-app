@@ -34,6 +34,11 @@ import '@ionic/vue/css/palettes/dark.system.css';
 /* Theme variables */
 import './theme/variables.css';
 
+import 'remixicon/fonts/remixicon.css';
+import '@fontsource/outfit/400.css';
+import '@fontsource/outfit/700.css';
+import '@fontsource/outfit/800.css';
+
 const app = createApp(App)
   .use(IonicVue)
   .use(router);
